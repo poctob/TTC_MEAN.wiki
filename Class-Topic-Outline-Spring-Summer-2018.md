@@ -63,6 +63,10 @@
 * Modules
 * Components
 * Example page
+#Ionic
+* Installation
+* Configuration
+* Testing
 # Bringing everything together
 * Project topic
 * Design
