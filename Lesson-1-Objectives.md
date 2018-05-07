@@ -1,4 +1,4 @@
-** Git/Cloud9 **
+**Git/Cloud9**
 * Introduction
 * MEAN presentation 
 * Create a github account
