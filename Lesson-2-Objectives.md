@@ -23,5 +23,7 @@
 * Overview
 * Installation
 * Updating
+* Overview of Blocking vs Non-Blocking
+* The Node.js Event Loop, Timers, and process.nextTick()
 * NPM ecosystem
 * package.json
