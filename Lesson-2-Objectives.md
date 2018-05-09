@@ -25,5 +25,6 @@
 * Updating
 * Overview of Blocking vs Non-Blocking
 * The Node.js Event Loop, Timers, and process.nextTick()
+* Event-Driven Architecture
 * NPM ecosystem
 * package.json
