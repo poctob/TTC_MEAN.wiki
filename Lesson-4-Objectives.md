@@ -16,3 +16,12 @@
     * `script(src='javascripts/js/bootstrap.min.js')`
   * Add some bootstrap styles to index.jade:
     * `span.badge.badge-secondary Welcome to #{title}`
+  * Explore getboostrap.com, add more styles to other pages.
+
+4. Install MongoDB
+   * Follow instructions here https://docs.mongodb.com/tutorials/install-mongodb-on-amazon/ to add Mongo repository
+   * `sudo yum update`
+   * `sudo yum install mongodb-org`
+   * `sudo mongod start`
+   * `mongo`
+   * Verify that connection is successful. Type `exit` to terminate.
