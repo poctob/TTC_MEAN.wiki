@@ -5,3 +5,14 @@
 
 2. Install Bootstrap
    * `npm install jquery popper.js bootstrap`
+
+3. Use Bootstrap
+  * Add static file path to app.js:
+    * `app.use(express.static(__dirname + '/node_modules/bootstrap/dist'));`
+    * `app.use(express.static(__dirname + '/node_modules/jquery/dist'));`
+  * Add references to layout.jade:
+    * `link(rel='stylesheet', href='/css/bootstrap.min.css')`
+    * `script(src='javascripts/jquery.min.js')`
+    * `script(src='javascripts/js/bootstrap.min.js')`
+  * Add some bootstrap styles to index.jade:
+    * `span.badge.badge-secondary Welcome to #{title}`
