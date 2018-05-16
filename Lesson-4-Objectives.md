@@ -25,3 +25,13 @@
    * `sudo mongod start`
    * `mongo`
    * Verify that connection is successful. Type `exit` to terminate.
+
+5. Install Mongoose:
+   * From the root of your application run `npm install --save mongoose`
+
+6. Add Mongoose to the application:
+   * Add new folder named "models" to your project.
+   * Add new file named "db.js" to "models" folder. => See example
+   * Edit app.js to use DB class and initiate the connection.
+   * Add new model named "tasks.js" to "models" folder => See example
+   * Modify tasksController.js to provide CRUD functionality => see example
