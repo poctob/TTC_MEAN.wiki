@@ -30,7 +30,7 @@
    * Follow instructions here https://docs.mongodb.com/tutorials/install-mongodb-on-amazon/ to add Mongo repository
    * `sudo yum update`
    * `sudo yum install mongodb-org`
-   * `sudo mongod start`
+   * `sudo service mongod start`
    * `mongo`
    * Verify that connection is successful. Type `exit` to terminate.
 
