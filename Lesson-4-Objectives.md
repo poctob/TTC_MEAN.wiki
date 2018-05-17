@@ -1,4 +1,4 @@
-1. Create new folder under your git root and name it "Lesson 4".
+1. Create new folder under your git root and name it "Lesson4".
 
 2. Install express in new folder.
 
