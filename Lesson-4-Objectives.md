@@ -42,4 +42,7 @@
    * Add new file named "db.js" to "models" folder. => See example
    * Edit app.js to use DB class and initiate the connection.
    * Add new model named "tasks.js" to "models" folder => See example
+   * Add new folder named "controllers" to your project.
+   * Add new file named "tasksController.js" to "models" folder. => See example
+   * Modify "tasks.js" to use "tasksController.js" => see example
    * Modify tasksController.js to provide CRUD functionality => see example
