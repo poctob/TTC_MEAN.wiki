@@ -1,4 +1,12 @@
-1. Install Nodemon
+1. Create new folder under your git root and name it "Lesson 4".
+
+2. Install express in new folder.
+
+3. Add tasks.js route and tasks.jade view. Modify app.js to use tasks route.
+
+4. Add new folder named "app" to the application root. Move "routes" and "views" into new folder. Edit app.js to use this path.
+
+2. Install Nodemon
    * `npm install -g nodemon`
    * `nodemon`
   You no longer have to start/stop node application to see your changes, Nodemon will do it for you.
