@@ -38,7 +38,7 @@
 6. Install bootstrap:
   * Change directory to heroes using command line terminal
   * `npm install jquery popper.js bootstrap --save`
-  * Edit src/styles.css , add the folloing line `@import "~bootstrap/dist/css/bootstrap.css";`
+  * Edit src/styles.css , add the following line `@import "~bootstrap/dist/css/bootstrap.css";`
   * Edit angular.json, find scripts array, add these two lines:
 
 `"./node_modules/jquery/dist/jquery.min.js",`
