@@ -44,6 +44,7 @@
 `"./node_modules/jquery/dist/jquery.min.js",`
 
 `"./node_modules/bootstrap/dist/js/bootstrap.min.js"`
+
 7. Build and run your application:
   * `ng serve --host $IP --port 8082 --public-host $C9_HOSTNAME --disable-host-check`
 
