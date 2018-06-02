@@ -30,3 +30,14 @@ Lesson5
 6. Edit app.js, change `app.use(express.static(...))` to point to `heroes/dist/heroes` directory. Remember that `..` will take you up one level in your folder structure. See https://nodejs.org/docs/latest/api/path.html#path_path_join_paths for details, or check out `Lesson7` folder in the develop branch of this repository.
 7. Navigate into `heroesapi` folder and start express server. When your preview the page, you should now see your angular application.
 
+## Add a catch-all route to use angular front end routing
+1. Edit app.js and add the following code after all other routes:
+```
+app.all('/*', function(req, res, next) {
+    // Just send the index.html for other files to support HTML5Mode
+    res.sendFile('index.html', { root: '../heroes/dist/heroes' });
+});
+```
+2. Verify that your angular routing works by navigating to `<your app url>/dashboard`.
+
+
