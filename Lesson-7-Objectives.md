@@ -1,0 +1,32 @@
+## Continue working on Tour of Heroes tutorial until completion
+
+## Getting Express to serve your Angular application
+1. Create a new folder named heroesapi under Lesson5 directory. Your new folder structure should look like this now:
+```
+Lesson5      
+ │
+ └─── heroes   <--- this is where your angular app lives.
+ │
+ └─── heroesapi <---- this is your new folder
+```
+2. Using the command line, navigate into heroes folder.
+2. Run `ng build` command.
+3. Verify that you have `dist` folder now. Your folder structure should look like this now:
+```
+Lesson5      
+ │
+ └─── heroes 
+       │  
+       └─── dist
+      ...    │
+             └─── heroes
+ │
+ └─── heroesapi
+```
+3. Using the command line, navigate into heroesapi folder.
+3. Install Express and Mongoose in that folder.
+4. Verify that Express can run and is accessible via browser.
+5. Edit app.js and remove all router references in require and app.use blocks.
+6. Edit app.js, change `app.use(express.static(...))` to point to `heroes/dist/heroes` directory. Remember that `..` will take you up one level in your folder structure. See https://nodejs.org/docs/latest/api/path.html#path_path_join_paths for details, or check out `Lesson7` folder in the develop branch of this repository.
+7. Navigate into `heroesapi` folder and start express server. When your preview the page, you should now see your angular application.
+
