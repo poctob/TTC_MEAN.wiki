@@ -34,6 +34,7 @@ Lesson5
 1. Create a new folder name `models` under `heroesapi` folder.
 2. Create `db.js` model with the database connect and disconnect functionalities.
 3. Create `heroes.js` model to store heroes information. 
+3. Modify `app.js` to use db model and establish a database connection on start up.
 4. Your folder structure will be as follows:
 ```
 Lesson5      
