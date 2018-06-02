@@ -95,13 +95,13 @@ app.all('/*', function(req, res, next) {
 ```
 2. Verify that your angular routing works by navigating to `<your app url>/dashboard`.
 
-## Change Angular app to use api routes instead of in memory server.
+## Change Angular app to use api routes instead of in memory server
 1. Modify `app.module.ts` and remove imports for `HttpClientInMemoryWebApiModule` and `InMemoryDataService`.
 2. Modify `hero.service.ts` to specify new URL for api requests `private heroesUrl = '/api';`
 3. Since the Id field changed from numeric to string on the api model, review all components and service files and change the data type for that field to be a string.
 4. Test your application, verify that Angular app communicates with the api service.
 
-## Styling and user experience.
+## Styling and user experience
 1. If not already done, add bootstrap to your Angular application.
 2. Modify your UI to use bootstrap for styling.
 3. Modify your UI to use bootstrap components for improved user experience.
