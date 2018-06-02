@@ -30,6 +30,59 @@ Lesson5
 6. Edit app.js, change `app.use(express.static(...))` to point to `heroes/dist/heroes` directory. Remember that `..` will take you up one level in your folder structure. See https://nodejs.org/docs/latest/api/path.html#path_path_join_paths for details, or check out `Lesson7` folder in the develop branch of this repository.
 7. Navigate into `heroesapi` folder and start express server. When your preview the page, you should now see your angular application.
 
+## Add database models
+1. Create a new folder name `models` under `heroesapi` folder.
+2. Create `db.js` model with the database connect and disconnect functionalities.
+3. Create `heroes.js` model to store heroes information. 
+4. Your folder structure will be as follows:
+```
+Lesson5      
+ │
+ └─── heroes   
+ │
+ └─── heroesapi 
+       │
+       └─── models
+            │ 
+            └─── db.js
+                 heroes.js
+  ...
+```
+## Add api controller
+1. Create a new folder name `controllers` under `heroesapi` folder.
+2. Add a new file named `heroesController.js` into `controllers` folder.
+3. Modify the controller to perform the following the following operations (we will go over each one in details in class, or use an example from Lesson5 folder of this repository:
+  * Create
+  * Retrieve
+  * Update
+  * Delete
+  * Search
+  * Find by Id
+4. Your folder structure will be as follows:
+```
+Lesson5      
+ │
+ └─── heroes   
+ │
+ └─── heroesapi 
+       │
+       └─── controllers
+            │ 
+            └─── heroesController.js
+  ...
+```
+## Add a route to serve api requests
+1. Add `api.js` file under `routes` folder.
+2. Modify the file to serve the following routes (note different verbs used in route definitions):
+```
+router.get('/', controller.retrieve);
+router.get('/search', controller.search);
+router.get('/:_id', controller.find);
+router.post('/', controller.create);
+router.put('/', controller.update);
+router.delete('/:_id', controller.delete);
+
+```
 ## Add a catch-all route to use angular front end routing
 1. Edit app.js and add the following code after all other routes:
 ```
