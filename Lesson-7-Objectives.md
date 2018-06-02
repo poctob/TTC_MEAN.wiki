@@ -101,4 +101,9 @@ app.all('/*', function(req, res, next) {
 3. Since the Id field changed from numeric to string on the api model, review all components and service files and change the data type for that field to be a string.
 4. Test your application, verify that Angular app communicates with the api service.
 
+## Styling and user experience.
+1. If not already done, add bootstrap to your Angular application.
+2. Modify your UI to use bootstrap for styling.
+3. Modify your UI to use bootstrap components for improved user experience.
+
 
