@@ -81,8 +81,10 @@ router.get('/:_id', controller.find);
 router.post('/', controller.create);
 router.put('/', controller.update);
 router.delete('/:_id', controller.delete);
-
 ```
+3. Modify `app.js` to use `api` router for all requests to `/api` URL.
+
+
 ## Add a catch-all route to use angular front end routing
 1. Edit app.js and add the following code after all other routes:
 ```
@@ -92,5 +94,11 @@ app.all('/*', function(req, res, next) {
 });
 ```
 2. Verify that your angular routing works by navigating to `<your app url>/dashboard`.
+
+## Change Angular app to use api routes instead of in memory server.
+1. Modify `app.module.ts` and remove imports for `HttpClientInMemoryWebApiModule` and `InMemoryDataService`.
+2. Modify `hero.service.ts` to specify new URL for api requests `private heroesUrl = '/api';`
+3. Since the Id field changed from numeric to string on the api model, review all components and service files and change the data type for that field to be a string.
+4. Test your application, verify that Angular app communicates with the api service.
 
 
